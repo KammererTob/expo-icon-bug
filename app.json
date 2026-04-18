@@ -2,6 +2,9 @@
   "expo": {
     "name": "expo-font-bug",
     "slug": "expo-font-bug",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "plugins": [
+      "@react-native-vector-icons/material-icons"
+    ]
   }
 }
